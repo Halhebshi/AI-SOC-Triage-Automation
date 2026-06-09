@@ -82,6 +82,3 @@ The union query across six tables is too broad for a real production environment
 
 The next iteration routes by alert product name first and runs targeted queries per source: MDE alerts hit device tables only, identity alerts hit sign-in and MDI tables only. Narrower queries, less noise in the prompt, lower token cost.
 
----
-
-*Built and validated in a personal lab tenant against live Defender XDR data. Endpoint names, subscription IDs, and API keys are excluded from this repository.*
